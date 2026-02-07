@@ -12,11 +12,13 @@
   },
   "dependencies": {
     "@repo/ui": "workspace:*",
+    "dotenv": "^17.2.4",
     "next": "16.1.5",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
   "devDependencies": {
+    "@repo/db": "workspace:*",
     "@repo/eslint-config": "workspace:*",
     "@repo/typescript-config": "workspace:*",
     "@types/node": "^22.15.3",
